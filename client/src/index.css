@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #F8F9FA;
+  color: #202124;
+}
+
+.font-google { font-family: 'Google Sans', sans-serif; }
+
+.bg-google-blue { background-color: #1A73E8 !important; }
+.text-google-blue { color: #1A73E8 !important; }
+.bg-google-blue-dark { background-color: #1557B0 !important; }
+.bg-google-blue-light { background-color: #E8F0FE !important; }
+.text-google-red { color: #EA4335 !important; }
+.bg-google-red-light { background-color: #FCE8E6 !important; }
+.text-google-green { color: #34A853 !important; }
+.bg-google-green-light { background-color: #E6F4EA !important; }
+.bg-google-yellow-light { background-color: #FEF7E0 !important; }
+.border-google-gray-100 { border-color: #F1F3F4 !important; }
+.border-google-gray-200 { border-color: #E8EAED !important; }
+.border-google-gray-300 { border-color: #DADCE0 !important; }
+.border-google-gray-400 { border-color: #BDC1C6 !important; }
+.bg-google-gray-50 { background-color: #F8F9FA !important; }
+.bg-google-gray-100 { background-color: #F1F3F4 !important; }
+.text-google-gray-500 { color: #9AA0A6 !important; }
+.text-google-gray-600 { color: #80868B !important; }
+.text-google-gray-700 { color: #5F6368 !important; }
+.text-google-gray-800 { color: #3C4043 !important; }
+.text-google-gray-900 { color: #202124 !important; }
+.hover\:bg-google-blue-dark:hover { background-color: #1557B0 !important; }
+.hover\:bg-google-gray-50:hover { background-color: #F8F9FA !important; }
+.hover\:bg-google-gray-100:hover { background-color: #F1F3F4 !important; }
+.focus\:border-google-blue:focus { border-color: #1A73E8 !important; }
+.focus\:ring-google-blue:focus { --tw-ring-color: #1A73E8 !important; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F1F3F4; }
+::-webkit-scrollbar-thumb { background: #DADCE0; border-radius: 3px; }
+
+input, select, textarea { font-family: 'Roboto', sans-serif; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+  .stack-mobile { flex-direction: column !important; }
+  .full-mobile { width: 100% !important; }
+  .p-mobile { padding: 16px !important; }
+  .grid-2-mobile { grid-template-columns: 1fr 1fr !important; }
+  .grid-1-mobile { grid-template-columns: 1fr !important; }
+}
